@@ -1,0 +1,65 @@
+<?xml version="1.0"?>
+<?xml-stylesheet type="text/xsl" href="users.xsl"?>
+
+<users>
+    <user>
+        <id>1</id>
+        <name>Ravi Kumar</name>
+        <role>Student</role>
+        <department>CSE</department>
+    </user>
+    <user>
+        <id>2</id>
+        <name>Sneha Reddy</name>
+        <role>Student</role>
+        <department>ECE</department>
+    </user>
+    <user>
+        <id>3</id>
+        <name>Arjun Rao</name>
+        <role>Faculty</role>
+        <department>CSE</department>
+    </user>
+    <user>
+        <id>4</id>
+        <name>Divya Sharma</name>
+        <role>Student</role>
+        <department>IT</department>
+    </user>
+    <user>
+        <id>5</id>
+        <name>Kiran Patel</name>
+        <role>Faculty</role>
+        <department>EEE</department>
+    </user>
+    <user>
+        <id>6</id>
+        <name>Meena Das</name>
+        <role>Student</role>
+        <department>MECH</department>
+    </user>
+    <user>
+        <id>7</id>
+        <name>Rahul Verma</name>
+        <role>Student</role>
+        <department>CIVIL</department>
+    </user>
+    <user>
+        <id>8</id>
+        <name>Anita Singh</name>
+        <role>Faculty</role>
+        <department>IT</department>
+    </user>
+    <user>
+        <id>9</id>
+        <name>Vikram Nair</name>
+        <role>Student</role>
+        <department>CSE</department>
+    </user>
+    <user>
+        <id>10</id>
+        <name>Pooja Gupta</name>
+        <role>Faculty</role>
+        <department>ECE</department>
+    </user>
+</users>
